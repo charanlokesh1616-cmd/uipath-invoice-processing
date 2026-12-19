@@ -1,0 +1,12 @@
+
+# Invoice Processing Automation Configuration
+
+InputFolder=Input
+OutputFolder=Output
+ProcessedFolder=Processed
+FailedFolder=Failed
+LogFolder=Logs
+
+ExcelFileName=InvoiceReport.xlsx
+LogFilePrefix=InvoiceProcessing
+AmountTolerance=0.01
