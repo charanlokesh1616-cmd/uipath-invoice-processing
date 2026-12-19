@@ -1,0 +1,4 @@
+Output/*.xlsx
+Logs/*.log
+*.tmp
+*.bak
